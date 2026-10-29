@@ -1,0 +1,3 @@
+In the naive method, the problem we notice is code repetition
+The same code was used multiple times in the Client class
+And on top of that, the addition of another class Program4 is difficult since we have to modify all the mains in Client. 

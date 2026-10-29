@@ -1,0 +1,3 @@
+In this part, we added the class ProgramFactory
+This class allows us to create an instance of ProgramInterface easily and use it in the client class to immidiately create an instance of the wanted class depending on the input number.
+In this part adding a class Program4 in the client code was very easy, we just do it in the ProgramFactory class, nothing changed in the Client code. 
